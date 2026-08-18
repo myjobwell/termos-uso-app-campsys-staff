@@ -1,70 +1,34 @@
-# Documentos legais — Fortes na Palavra
+# Documentos legais — CampSys Staff
 
-Site estático com Termos de Uso, Política de Privacidade e instruções para encerramento de acesso e exclusão de dados. Foi preparado para hospedagem gratuita no GitHub Pages, sem etapa de compilação.
+Site estático oficial com Termos de Uso e Política de Privacidade do aplicativo CampSys Staff em um único documento.
 
-## Antes de publicar
+## URLs públicas
 
-Confirme estes dados em todas as páginas:
+- Documento único: `https://myjobwell.github.io/termos-uso-app-campsys-staff/`
+- Encerramento e exclusão: `https://myjobwell.github.io/termos-uso-app-campsys-staff/account-deletion.html`
 
-- responsável: **sysEventos Tecnologia e Inovação LTDA**;
-- CNPJ: **64.286.395/0001-13**;
-- contato: **myjobwell@gmail.com**;
-- foro e endereço geral: **Rio Branco, Acre**;
-- data de vigência: **10 de agosto de 2026**.
+As rotas históricas `terms.html` e `privacy.html` redirecionam para as respectivas seções do documento único.
 
-O texto considera a versão 1.0.0 do Flutter analisada em agosto de 2026. Revise a política sempre que adicionar analytics, anúncios, pagamentos, criação de conta, formulários, permissões do aparelho ou novos prestadores.
+## Escopo declarado
 
-## Publicar no GitHub Pages
+- autenticação corporativa sem criação autônoma de conta;
+- avaliações de clubes e observações do staff;
+- funcionamento offline e sincronização;
+- câmera opcional para QR Code, com entrada manual alternativa;
+- armazenamento seguro dos tokens e banco local por credencial;
+- eliminação do cache e da fila no logout voluntário;
+- ausência de anúncios, pagamentos e rastreamento.
 
-1. Crie no GitHub um repositório público, por exemplo `fortes-na-palavra-legal`.
-2. Dentro desta pasta, inicialize o Git e envie os arquivos:
+## Responsável
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Publica documentos legais do Fortes na Palavra"
-   git branch -M main
-   git remote add origin https://github.com/SEU-USUARIO/fortes-na-palavra-legal.git
-   git push -u origin main
-   ```
+sysEventos Tecnologia e Inovação LTDA
 
-3. No GitHub, abra **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch **main**, pasta **/(root)** e clique em **Save**.
+CNPJ 64.286.395/0001-13
 
-Após alguns minutos, os links terão este formato:
+Rio Branco — Acre
 
-- página inicial: `https://SEU-USUARIO.github.io/fortes-na-palavra-legal/`
-- Política de Privacidade: `https://SEU-USUARIO.github.io/fortes-na-palavra-legal/privacy.html`
-- Termos de Uso: `https://SEU-USUARIO.github.io/fortes-na-palavra-legal/terms.html`
-- encerramento/exclusão: `https://SEU-USUARIO.github.io/fortes-na-palavra-legal/account-deletion.html`
+Contato: `myjobwell@gmail.com`
 
-Use o link `privacy.html` no campo de Política de Privacidade da Google Play e App Store. Se a loja solicitar uma URL externa de exclusão, use `account-deletion.html`.
+Vigência atual: 18 de agosto de 2026.
 
-## Estrutura
-
-```text
-.
-├── index.html
-├── terms.html
-├── privacy.html
-├── account-deletion.html
-├── 404.html
-├── assets/
-│   ├── styles.css
-│   └── site.js
-├── .nojekyll
-└── robots.txt
-```
-
-## Teste local
-
-Não é obrigatório instalar dependências. Para conferir os links em um servidor local:
-
-```bash
-python3 -m http.server 8080
-```
-
-Abra `http://localhost:8080`.
-
-> Este material é um modelo informativo adaptado ao código do aplicativo e não substitui revisão jurídica profissional nem a conferência das práticas reais do servidor.
+Este material deve ser revisado sempre que mudarem o aplicativo, o backend, os prestadores, os prazos de retenção ou a legislação. Ele não substitui revisão jurídica profissional.
